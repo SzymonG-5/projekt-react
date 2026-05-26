@@ -1,0 +1,4 @@
+npx create-react-app moje-psy
+cd moje-psy
+npm install lucide-react
+npm start
